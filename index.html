@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI 부업 궁합 — 질문 8개로 찾는 나에게 맞는 AI 부업</title>
+<meta name="description" content="질문 8개, 1분. 11가지 AI 부업 가운데 나와 맞는 것과 첫 7일 할 일, 바로 복사해 쓰는 AI 지시문을 알려 드려요. 설치·로그인 없음.">
+<meta property="og:title" content="AI 부업 궁합 — 나에게 맞는 AI 부업은?">
+<meta property="og:description" content="질문 8개로 나와 맞는 AI 부업과 첫 7일 계획을 찾아 줘요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sesepark.github.io/contest-side-hustle-match/">
+<meta property="og:image" content="https://sesepark.github.io/contest-side-hustle-match/og.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="AI 부업 궁합 — 질문 8개로 나에게 맞는 AI 부업과 첫 7일 계획을 찾아 줘요">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F3A93">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#/" aria-label="처음으로"><span aria-hidden="true">🧭</span> <span data-i18n="brand">AI 부업 궁합</span></a>
+  <button class="lang" id="langBtn" type="button" aria-label="Language">EN</button>
+</header>
+
+<main id="app">
+  <!-- 첫 화면 -->
+  <section id="home" class="view">
+    <div class="hero">
+      <div class="wrap">
+        <p class="kicker" data-i18n="kicker">질문 8개 · 1분 · 설치·로그인 없음</p>
+        <h1 data-i18n="h1">나에게 맞는<br>AI 부업은?</h1>
+        <p class="lead" data-i18n="lead">AI로 무엇을 만들어 팔지 막막하다면, 답 8개로 11가지 부업 가운데 나와 맞는 것을 골라 드려요. 첫 7일 할 일과 바로 복사해 쓰는 AI 지시문까지.</p>
+        <a class="btn btn-main" href="#/q/1?new" data-i18n="start">1분 테스트 시작</a>
+        <p class="hint" data-i18n="privacy">공유를 누르기 전까지 답은 이 기기 밖으로 나가지 않아요.</p>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <h2 class="sec" data-i18n="galleryTitle">11가지 AI 부업 구경하기</h2>
+      <p class="sub" data-i18n="gallerySub">테스트 없이 눌러서 바로 볼 수도 있어요.</p>
+      <ul class="gallery" id="gallery"></ul>
+
+      <h2 class="sec" data-i18n="howTitle">이렇게 알려 드려요</h2>
+      <ol class="how">
+        <li><b data-i18n="how1t">나와 맞는 부업 1~3위</b><span data-i18n="how1">시간·자신 있는 것·쓸 돈·버는 방식에 맞춰 궁합을 계산해요.</span></li>
+        <li><b data-i18n="how2t">첫 7일 할 일</b><span data-i18n="how2">하루에 하나씩. 체크하면 이 기기에 저장돼요.</span></li>
+        <li><b data-i18n="how3t">복사해서 쓰는 AI 지시문</b><span data-i18n="how3">ChatGPT·Claude·Gemini에 그대로 붙여 넣으면 첫날 할 일을 바로 시작할 수 있어요.</span></li>
+        <li><b data-i18n="how4t">조심할 것</b><span data-i18n="how4">AI 그림 저작권, 남의 글 베끼기, 세금 신고처럼 미리 알면 좋은 것.</span></li>
+      </ol>
+
+      <section class="story" id="story">
+        <h2 class="sec" data-i18n="storyTitle">만든 이야기</h2>
+        <p data-i18n="story1">선봄 AI 박람회에 내려고 만든 작은 웹 도구예요. "AI로 뭘 만들어 팔지"에서 멈춘 사람이 첫걸음을 떼게 하려고 만들었어요.</p>
+        <table class="made">
+          <tr><th data-i18n="madeTool">쓴 AI</th><td data-i18n="madeToolV">Claude Code(Claude Opus 5.5) — 조사, 기획, 질문·유형 글, 코드, 화면</td></tr>
+          <tr><th data-i18n="madeTime">걸린 시간</th><td data-i18n="madeTimeV">하루(2026년 12월 1일)</td></tr>
+          <tr><th data-i18n="madeHow">만든 방법</th><td data-i18n="madeHowV">참가자가 미리 적어 둔 정보와 기준을 바탕으로 AI 에이전트가 공모전 공고를 읽고, 부업 유형 11개와 질문 8개를 설계하고, 사이트를 만들었어요. 다른 AI가 검수했어요.</td></tr>
+          <tr><th data-i18n="madeCalc">계산 방식</th><td data-i18n="madeCalcV">답마다 유형별 점수를 더하고, 그 유형이 받을 수 있는 최고점과 비교해 궁합을 내요. 답을 받아 가는 서버 없이, 휴대폰 브라우저 안에서 바로 계산해요.</td></tr>
+        </table>
+        <p class="note" data-i18n="disclaimer">결과는 참고용이에요. 수입을 약속하지 않아요.</p>
+      </section>
+    </div>
+  </section>
+
+  <!-- 질문 -->
+  <section id="quiz" class="view" hidden>
+    <div class="wrap">
+      <div class="progress" aria-hidden="true"><div class="progress-fill" id="progFill"></div></div>
+      <p class="step" id="stepLabel">1 / 8</p>
+      <h1 class="question" id="qText"></h1>
+      <div class="opts" id="opts" role="list"></div>
+      <button class="link back" id="backBtn" type="button" data-i18n="back">← 이전 질문</button>
+    </div>
+  </section>
+
+  <!-- 결과 / 유형 보기 -->
+  <section id="result" class="view" hidden>
+    <div class="rhead">
+      <div class="wrap">
+        <p class="kicker" id="rKicker"></p>
+        <div class="rtop">
+          <div class="remoji" id="rEmoji" aria-hidden="true"></div>
+          <div class="rscore" id="rScoreBox">
+            <span class="rscore-num" id="rScore"></span>
+            <span class="rscore-lbl" data-i18n="match">궁합</span>
+          </div>
+        </div>
+        <h1 class="rname" id="rName"></h1>
+        <p class="rone" id="rOne"></p>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div id="whyBox">
+        <h2 class="sec" data-i18n="whyTitle">이렇게 답해서 잘 맞아요</h2>
+        <ul class="why" id="rWhy"></ul>
+      </div>
+
+      <dl class="facts" id="rFacts"></dl>
+
+      <h2 class="sec" id="planHead"><span data-i18n="planTitle">첫 7일 할 일</span> <small class="done" id="planDone"></small></h2>
+      <ol class="plan" id="rPlan"></ol>
+
+      <h2 class="sec" id="promptHead" data-i18n="promptTitle">첫날 AI에게 이렇게 말해 보세요</h2>
+      <p class="sub" data-i18n="promptSub">[ ] 안을 내 이야기로 바꿔 ChatGPT·Claude·Gemini에 붙여 넣으세요.</p>
+      <div class="prompt">
+        <p id="rPrompt"></p>
+        <button class="btn btn-small" id="copyPrompt" type="button" data-i18n="copy">지시문 복사</button>
+      </div>
+
+      <h2 class="sec" data-i18n="cautionTitle">조심할 것</h2>
+      <ul class="caution" id="rCaution"></ul>
+
+      <div id="runnerBox">
+        <h2 class="sec" data-i18n="runnerTitle">이것도 잘 맞아요</h2>
+        <ul class="runners" id="rRunners"></ul>
+      </div>
+
+      <div class="share" id="shareBox">
+        <h2 class="sec" data-i18n="shareTitle">친구는 뭐가 나올까?</h2>
+        <div class="share-row">
+          <button class="btn btn-main" id="shareLink" type="button" data-i18n="shareLink">결과 링크 보내기</button>
+          <button class="btn btn-line" id="saveCard" type="button" data-i18n="saveCard">결과 카드 저장</button>
+        </div>
+      </div>
+
+      <div class="expo">
+        <p class="expo-t" data-i18n="expoT">다 만들었다면, 선봄 AI 박람회에 부스를 내 보세요</p>
+        <p class="expo-s" data-i18n="expoS">AI로 만든 서비스와 부업 상품을 무료로 전시하는 온라인 박람회예요. 이 테스트도 거기 출품했어요.</p>
+        <div class="share-row">
+          <a class="btn btn-orange" id="voteBtn" href="https://seonbom.com/expo?f=ct" target="_blank" rel="noopener" data-i18n="vote">이 부스에 투표하기</a>
+          <a class="btn btn-line" href="https://seonbom.com/" target="_blank" rel="noopener" data-i18n="expoGo">박람회 구경하기</a>
+        </div>
+      </div>
+
+      <div class="again">
+        <a class="btn btn-line" href="#/q/1?new" id="againBtn" data-i18n="again">테스트 다시 하기</a>
+        <a class="link" href="#/" data-i18n="home">처음으로</a>
+      </div>
+      <p class="note" data-i18n="disclaimer">결과는 참고용이에요. 수입을 약속하지 않아요.</p>
+      <p class="note" data-i18n="tax">수입이 생기면 다음 해 5월 종합소득세 신고 대상이 될 수 있어요. 학교·회사의 겸업 규정도 확인하세요.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p data-i18n="foot">AI 부업 궁합 · 제1회 선봄 AI 박람회 출품작 · Claude Code로 만듦</p>
+    <p><a href="https://github.com/sesepark/contest-side-hustle-match" target="_blank" rel="noopener">GitHub</a> · <span data-i18n="font">글꼴 Pretendard(OFL)</span></p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="booth.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
